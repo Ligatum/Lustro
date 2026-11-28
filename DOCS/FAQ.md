@@ -1,6 +1,6 @@
 # Lustro V1 FAQ
 
-**Last Updated 2026-11-24**
+**Last Updated 2026-11-24**.
 
 *This FAQ is a plain-language summary for convenience only. It does not modify, extend, or override the Ligatum Technology License (LTL) 1.0 or the Lustro Ecosystem Policy.*
 

@@ -6,13 +6,13 @@ The project is intentionally split into dedicated repositories:
 * **[Lustro_API](https://github.com/Ligatum/Lustro_API)** — repository containing the API implementation.
 * **[Lustro_Audit](https://github.com/Ligatum/Lustro_Audit)** — repository with internal audit code and analysis.
 
-The API is also available with **[crates.io](https://crates.io/crates/lustro_api)** and **[pypi.org](https://pypi.org/project/lustro-api/)**.
+The API is also available via **[crates.io](https://crates.io/crates/lustro_api)** and **[pypi.org](https://pypi.org/project/lustro-api/)**.
 
 ---
 
 **Lustro V1** is a 256-bit deterministic, single-pass diffusion engine where transformation parameters are derived dynamically from the evolving state itself. Lustro relies on two complementary mechanisms: ERD generates control parameters through a multi-stage, co-evolving internal state and applies them to the shared state, which then feeds into IDM's next round of the main transformation.
 
-Implemented in **Rust**, it provides a unified **API with streaming, batching, live-state forking, library level hierarchical stream management and automatic parallel stream dispatch**. The API provides **Python** and **C/C++** extensions.
+Implemented in **Rust**, it provides a unified API with **streaming, batching, live-state forking, library level hierarchical stream management** and **automatic parallel stream dispatch**. The API provides **Python** and **C/C++** extensions.
 
 The engine is evaluated as a core mechanism for:
 

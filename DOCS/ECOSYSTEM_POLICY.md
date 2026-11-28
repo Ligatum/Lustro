@@ -1,6 +1,6 @@
 # Lustro Ecosystem Policy
 
-**Last Updated 2026.11.24**
+**Last Updated 2026-11-24**.
 
 *This document is informational only and does not modify or extend the Ligatum Technology License and will evolve independently from the license.*
 
