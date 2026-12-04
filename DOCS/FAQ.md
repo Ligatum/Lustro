@@ -71,4 +71,4 @@ For commercial licensing, exceptions, or clarification regarding your architectu
 📧 **licensing@ligatum.com**
 
 ---
-*Ligatum Technology License (LTL) 1.0 · Lustro Ecosystem Policy 1.0 · Copyright © 2026 Ligatum*
+
